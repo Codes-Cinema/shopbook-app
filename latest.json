@@ -1,7 +1,7 @@
 {
   "android": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "url": "https://github.com/Codes-Cinema/shopbook-app/releases/latest/download/Shopbook.apk",
-    "notes": ["The first version of Shopbook"]
+    "notes": ["A new, clearer app icon"]
   }
 }
