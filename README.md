@@ -18,3 +18,7 @@ Do not remove the old app first. Removing it deletes your records. Save a backup
 ## iPhone
 
 Not available yet.
+
+## Privacy
+
+Your records stay on your phone. Read the [privacy policy](PRIVACY.md).
