@@ -1,6 +1,6 @@
 # Shopbook privacy policy
 
-Last changed: 27 December 2026
+Last changed: 28 December 2026
 
 Shopbook is made by Codes Cinema. It is a sales, profit and debt book for small shops.
 
@@ -28,4 +28,4 @@ Delete a sale, expense or payment inside the app, or remove Shopbook from your p
 
 ## Contact
 
-Use the contact email on the Shopbook page on Google Play.
+Questions about your privacy? Email [contact@codescinema.com](mailto:contact@codescinema.com).
